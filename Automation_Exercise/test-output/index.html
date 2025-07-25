@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>
+    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 5 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-AutomationExercise_Suite" class="navigator-link">
+              <span class="suite-name border-failed">AutomationExercise_Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-AutomationExercise_Suite" class="navigator-link ">
+                    <span>D:\eclipse-workspace\Automation_Exercise\testng_Smoke.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-AutomationExercise_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-AutomationExercise_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-AutomationExercise_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-AutomationExercise_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-AutomationExercise_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-AutomationExercise_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">12 methods, 5 failed,   7 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-AutomationExercise_Suite" class="hide-methods failed suite-AutomationExercise_Suite"> (hide)</a> <!-- hide-methods failed suite-AutomationExercise_Suite -->
+                      <a href="#" panel-name="suite-AutomationExercise_Suite" class="show-methods failed suite-AutomationExercise_Suite"> (show)</a> <!-- show-methods failed suite-AutomationExercise_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-AutomationExercise_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationExercise_Suite" title="com.automationexercise.testcases.AccountCreationPageTest" class="method navigator-link" hash-for-method="accountCreationTest({Company=Wipro, Email=khuship79539@gmail.com, Address=Pune, FirstName=Khushboo, Gender=Mrs., City=SR...)">accountCreationTest({Company=Wipro, Email=khuship79539@gmail.com, Address=Pune, FirstName=Khushboo, Gender=Mrs., City=SR...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationExercise_Suite" title="com.automationexercise.testcases.AccountCreationPageTest" class="method navigator-link" hash-for-method="accountCreationTest({Company=TCS, Email=Gauravp@gmail.com, Address=Mumbai, FirstName=Gaurav, Gender=Mr., City=XYZ, Mobil...)">accountCreationTest({Company=TCS, Email=Gauravp@gmail.com, Address=Mumbai, FirstName=Gaurav, Gender=Mr., City=XYZ, Mobil...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationExercise_Suite" title="com.automationexercise.testcases.AccountCreationPageTest" class="method navigator-link" hash-for-method="accountCreationTest({Company=Reliance, Email=Akshaypagare12@gmail.com, Address=Pune, FirstName=Akshay, Gender=Mr., City=...)">accountCreationTest({Company=Reliance, Email=Akshaypagare12@gmail.com, Address=Pune, FirstName=Akshay, Gender=Mr., City=...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationExercise_Suite" title="com.automationexercise.testcases.AccountCreationPageTest" class="method navigator-link" hash-for-method="accountCreationTest({Company=Infosys, Email=shubham12@gmail.com, Address=Nashik, FirstName=Shubham, Gender=Mr., City=Nas...)">accountCreationTest({Company=Infosys, Email=shubham12@gmail.com, Address=Nashik, FirstName=Shubham, Gender=Mr., City=Nas...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationExercise_Suite" title="com.automationexercise.testcases.AccountCreationPageTest" class="method navigator-link" hash-for-method="deleteUserAccount">deleteUserAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-AutomationExercise_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-AutomationExercise_Suite" class="hide-methods passed suite-AutomationExercise_Suite"> (hide)</a> <!-- hide-methods passed suite-AutomationExercise_Suite -->
+                      <a href="#" panel-name="suite-AutomationExercise_Suite" class="show-methods passed suite-AutomationExercise_Suite"> (show)</a> <!-- show-methods passed suite-AutomationExercise_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-AutomationExercise_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationExercise_Suite" title="com.automationexercise.testcases.LoginPageTest" class="method navigator-link" hash-for-method="TC_001_loginWithValidData(srpagare27@gmail.com, admin@123)">TC_001_loginWithValidData(srpagare27@gmail.com, admin@123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationExercise_Suite" title="com.automationexercise.testcases.LoginPageTest" class="method navigator-link" hash-for-method="TC_002_loginWithInvalidData(srpagare2795@gmail.com, admin@123)">TC_002_loginWithInvalidData(srpagare2795@gmail.com, admin@123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationExercise_Suite" title="com.automationexercise.testcases.LoginPageTest" class="method navigator-link" hash-for-method="TC_003_logoutFunction(srpagare27@gmail.com, admin@123)">TC_003_logoutFunction(srpagare27@gmail.com, admin@123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationExercise_Suite" title="com.automationexercise.testcases.LoginPageTest" class="method navigator-link" hash-for-method="TC_004_newUserCreation">TC_004_newUserCreation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationExercise_Suite" title="com.automationexercise.testcases.AccountCreationPageTest" class="method navigator-link" hash-for-method="newUserSubscription">newUserSubscription</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationExercise_Suite" title="com.automationexercise.testcases.IndexPageTest" class="method navigator-link" hash-for-method="verifyLogo">verifyLogo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AutomationExercise_Suite" title="com.automationexercise.testcases.IndexPageTest" class="method navigator-link" hash-for-method="verifyTitle">verifyTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-AutomationExercise_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-AutomationExercise_Suite" class="panel AutomationExercise_Suite">
+          <div class="suite-AutomationExercise_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.automationexercise.testcases.AccountCreationPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="accountCreationTest({Company=Wipro, Email=khuship79539@gmail.com, Address=Pune, FirstName=Khushboo, Gender=Mrs., City=SR...)">
+                  </a> <!-- accountCreationTest({Company=Wipro, Email=khuship79539@gmail.com, Address=Pune, FirstName=Khushboo, Gender=Mrs., City=SR...) -->
+                  <span class="method-name">accountCreationTest</span>
+                  <span class="parameters">({Company=Wipro, Email=khuship79539@gmail.com, Address=Pune, FirstName=Khushboo, Gender=Mrs., City=SRP, Mobile=8609404858, Name=Khushboo Pagare, Month=6, Year=1999, State=Singapore, Zipcode=769406, Country=Singapore, LastName=Pagare, Day=4, Password=784435})</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: Unable to locate element: //input[@id=&apos;id_gender2&apos;]
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [c91a840a-131d-4c86-9de1-8f690237cc20, findElement {using=xpath, value=//input[@id=&apos;id_gender2&apos;]}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 140.0.4, moz:accessibilityChecks: false, moz:buildID: 20250707120347, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 14884, moz:profile: C:\Users\WINDOW~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: c91a840a-131d-4c86-9de1-8f690237cc20
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy20.click(Unknown Source)
+	at com.automationexercise.pageobjects.AccountCreationPage.createAccount(AccountCreationPage.java:119)
+	at com.automationexercise.testcases.AccountCreationPageTest.accountCreationTest(AccountCreationPageTest.java:51)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="accountCreationTest({Company=TCS, Email=Gauravp@gmail.com, Address=Mumbai, FirstName=Gaurav, Gender=Mr., City=XYZ, Mobil...)">
+                  </a> <!-- accountCreationTest({Company=TCS, Email=Gauravp@gmail.com, Address=Mumbai, FirstName=Gaurav, Gender=Mr., City=XYZ, Mobil...) -->
+                  <span class="method-name">accountCreationTest</span>
+                  <span class="parameters">({Company=TCS, Email=Gauravp@gmail.com, Address=Mumbai, FirstName=Gaurav, Gender=Mr., City=XYZ, Mobile=6749495749, Name=Gaurav Pagare, Month=6, Year=1997, State=New York, Zipcode=954043, Country=United States, LastName=Pagare, Day=5, Password=543367})</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: Unable to locate element: //input[@id=&apos;id_gender1&apos;]
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [8d32263c-c408-4f9a-a41c-55c92a475cef, findElement {using=xpath, value=//input[@id=&apos;id_gender1&apos;]}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 140.0.4, moz:accessibilityChecks: false, moz:buildID: 20250707120347, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 9784, moz:profile: C:\Users\WINDOW~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 8d32263c-c408-4f9a-a41c-55c92a475cef
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy20.click(Unknown Source)
+	at com.automationexercise.pageobjects.AccountCreationPage.createAccount(AccountCreationPage.java:117)
+	at com.automationexercise.testcases.AccountCreationPageTest.accountCreationTest(AccountCreationPageTest.java:51)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="accountCreationTest({Company=Reliance, Email=Akshaypagare12@gmail.com, Address=Pune, FirstName=Akshay, Gender=Mr., City=...)">
+                  </a> <!-- accountCreationTest({Company=Reliance, Email=Akshaypagare12@gmail.com, Address=Pune, FirstName=Akshay, Gender=Mr., City=...) -->
+                  <span class="method-name">accountCreationTest</span>
+                  <span class="parameters">({Company=Reliance, Email=Akshaypagare12@gmail.com, Address=Pune, FirstName=Akshay, Gender=Mr., City=Perth, Mobile=7894637483, Name=Akshay Pagare, Month=5, Year=1996, State=Perth, Zipcode=493057, Country=Australia, LastName=Pagare, Day=5, Password=535542})</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: Unable to locate element: //input[@id=&apos;id_gender1&apos;]
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [e9cc4243-ed5b-4e99-ab1a-20f1d490ab74, findElement {using=xpath, value=//input[@id=&apos;id_gender1&apos;]}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 140.0.4, moz:accessibilityChecks: false, moz:buildID: 20250707120347, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 12824, moz:profile: C:\Users\WINDOW~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: e9cc4243-ed5b-4e99-ab1a-20f1d490ab74
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy20.click(Unknown Source)
+	at com.automationexercise.pageobjects.AccountCreationPage.createAccount(AccountCreationPage.java:117)
+	at com.automationexercise.testcases.AccountCreationPageTest.accountCreationTest(AccountCreationPageTest.java:51)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="accountCreationTest({Company=Infosys, Email=shubham12@gmail.com, Address=Nashik, FirstName=Shubham, Gender=Mr., City=Nas...)">
+                  </a> <!-- accountCreationTest({Company=Infosys, Email=shubham12@gmail.com, Address=Nashik, FirstName=Shubham, Gender=Mr., City=Nas...) -->
+                  <span class="method-name">accountCreationTest</span>
+                  <span class="parameters">({Company=Infosys, Email=shubham12@gmail.com, Address=Nashik, FirstName=Shubham, Gender=Mr., City=Nashik, Mobile=9864638525, Name=Shubham Pagare, Month=1, Year=1995, State=Maharashtra, Zipcode=738930, Country=India, LastName=Pagare, Day=27, Password=122421})</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: Unable to locate element: //input[@id=&apos;id_gender1&apos;]
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [5a852555-1306-4866-b0c3-4fb37c66a6ea, findElement {using=xpath, value=//input[@id=&apos;id_gender1&apos;]}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 140.0.4, moz:accessibilityChecks: false, moz:buildID: 20250707120347, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 10836, moz:profile: C:\Users\WINDOW~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 5a852555-1306-4866-b0c3-4fb37c66a6ea
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy20.click(Unknown Source)
+	at com.automationexercise.pageobjects.AccountCreationPage.createAccount(AccountCreationPage.java:117)
+	at com.automationexercise.testcases.AccountCreationPageTest.accountCreationTest(AccountCreationPageTest.java:51)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteUserAccount">
+                  </a> <!-- deleteUserAccount -->
+                  <span class="method-name">deleteUserAccount</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: Cannot locate option with value: 1995
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.findOptionsByValue(Select.java:393)
+	at org.openqa.selenium.support.ui.Select.selectByValue(Select.java:277)
+	at com.automationexercise.pageobjects.AccountCreationPage.createAccount(AccountCreationPage.java:136)
+	at com.automationexercise.testcases.AccountCreationPageTest.deleteUserAccount(AccountCreationPageTest.java:81)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AutomationExercise_Suite-class-failed -->
+          <div class="suite-AutomationExercise_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.testcases.LoginPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_001_loginWithValidData(srpagare27@gmail.com, admin@123)">
+                  </a> <!-- TC_001_loginWithValidData(srpagare27@gmail.com, admin@123) -->
+                  <span class="method-name">TC_001_loginWithValidData</span>
+                  <span class="parameters">(srpagare27@gmail.com, admin@123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_002_loginWithInvalidData(srpagare2795@gmail.com, admin@123)">
+                  </a> <!-- TC_002_loginWithInvalidData(srpagare2795@gmail.com, admin@123) -->
+                  <span class="method-name">TC_002_loginWithInvalidData</span>
+                  <span class="parameters">(srpagare2795@gmail.com, admin@123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_003_logoutFunction(srpagare27@gmail.com, admin@123)">
+                  </a> <!-- TC_003_logoutFunction(srpagare27@gmail.com, admin@123) -->
+                  <span class="method-name">TC_003_logoutFunction</span>
+                  <span class="parameters">(srpagare27@gmail.com, admin@123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC_004_newUserCreation">
+                  </a> <!-- TC_004_newUserCreation -->
+                  <span class="method-name">TC_004_newUserCreation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AutomationExercise_Suite-class-passed -->
+          <div class="suite-AutomationExercise_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.testcases.IndexPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLogo">
+                  </a> <!-- verifyLogo -->
+                  <span class="method-name">verifyLogo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyTitle">
+                  </a> <!-- verifyTitle -->
+                  <span class="method-name">verifyTitle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AutomationExercise_Suite-class-passed -->
+          <div class="suite-AutomationExercise_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.testcases.AccountCreationPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="newUserSubscription">
+                  </a> <!-- newUserSubscription -->
+                  <span class="method-name">newUserSubscription</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-AutomationExercise_Suite-class-passed -->
+        </div> <!-- panel AutomationExercise_Suite -->
+        <div panel-name="test-xml-AutomationExercise_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">D:\eclipse-workspace\Automation_Exercise\testng_Smoke.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;AutomationExercise_Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.automationexercise.utility.ExtentListenerClass&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test1&quot;&gt;
+    &lt;parameter name=&quot;browser&quot; value=&quot;FireFox&quot;/&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.automationexercise.testcases.IndexPageTest&quot;/&gt;
+      &lt;class name=&quot;com.automationexercise.testcases.LoginPageTest&quot;/&gt;
+      &lt;class name=&quot;com.automationexercise.testcases.AccountCreationPageTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test1 --&gt;
+&lt;/suite&gt; &lt;!-- AutomationExercise_Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-AutomationExercise_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for AutomationExercise_Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Test1 (3 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-AutomationExercise_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for AutomationExercise_Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-AutomationExercise_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for AutomationExercise_Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_AutomationExercise_Suite');
+function tableData_AutomationExercise_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(12);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'TC_003_logoutFunction')
+data.setCell(0, 2, 'com.automationexercise.testcases.LoginPageTest')
+data.setCell(0, 3, 23410);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'newUserSubscription')
+data.setCell(1, 2, 'com.automationexercise.testcases.AccountCreationPageTest')
+data.setCell(1, 3, 20930);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'accountCreationTest')
+data.setCell(2, 2, 'com.automationexercise.testcases.AccountCreationPageTest')
+data.setCell(2, 3, 19821);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'deleteUserAccount')
+data.setCell(3, 2, 'com.automationexercise.testcases.AccountCreationPageTest')
+data.setCell(3, 3, 19466);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'accountCreationTest')
+data.setCell(4, 2, 'com.automationexercise.testcases.AccountCreationPageTest')
+data.setCell(4, 3, 19036);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'accountCreationTest')
+data.setCell(5, 2, 'com.automationexercise.testcases.AccountCreationPageTest')
+data.setCell(5, 3, 18624);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'accountCreationTest')
+data.setCell(6, 2, 'com.automationexercise.testcases.AccountCreationPageTest')
+data.setCell(6, 3, 16300);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'TC_001_loginWithValidData')
+data.setCell(7, 2, 'com.automationexercise.testcases.LoginPageTest')
+data.setCell(7, 3, 14240);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'TC_004_newUserCreation')
+data.setCell(8, 2, 'com.automationexercise.testcases.LoginPageTest')
+data.setCell(8, 3, 11292);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'TC_002_loginWithInvalidData')
+data.setCell(9, 2, 'com.automationexercise.testcases.LoginPageTest')
+data.setCell(9, 3, 10398);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifyLogo')
+data.setCell(10, 2, 'com.automationexercise.testcases.IndexPageTest')
+data.setCell(10, 3, 402);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'verifyTitle')
+data.setCell(11, 2, 'com.automationexercise.testcases.IndexPageTest')
+data.setCell(11, 3, 34);
+window.suiteTableData['AutomationExercise_Suite']= { tableData: data, tableDiv: 'times-div-AutomationExercise_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 2 minutes</span>
+              <div id="times-div-AutomationExercise_Suite">
+              </div> <!-- times-div-AutomationExercise_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-AutomationExercise_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for AutomationExercise_Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-AutomationExercise_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">4 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.automationexercise.testcases.LoginPageTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">loadconfig</span>
+                <br/>
+                <span class="ignored-method-name">afterSuite</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.automationexercise.testcases.AccountCreationPageTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">loadconfig</span>
+                <br/>
+                <span class="ignored-method-name">afterSuite</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-AutomationExercise_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.testcases.IndexPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">loadconfig</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(FireFox)</span>
+                <span class="method-start">1851 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyLogo</span>
+                <span class="method-start">29062 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">29488 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(FireFox)</span>
+                <span class="method-start">37332 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyTitle</span>
+                <span class="method-start">56107 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">56144 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.testcases.LoginPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(FireFox)</span>
+                <span class="method-start">66104 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC_001_loginWithValidData(srpagare27@gmail.com, admin@123)</span>
+                <span class="method-start">84594 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">98863 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(FireFox)</span>
+                <span class="method-start">104266 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC_002_loginWithInvalidData(srpagare2795@gmail.com, admin@123)</span>
+                <span class="method-start">123247 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">133648 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(FireFox)</span>
+                <span class="method-start">137708 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC_003_logoutFunction(srpagare27@gmail.com, admin@123)</span>
+                <span class="method-start">156613 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">180032 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(FireFox)</span>
+                <span class="method-start">185833 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC_004_newUserCreation</span>
+                <span class="method-start">205236 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">216663 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.testcases.AccountCreationPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(FireFox)</span>
+                <span class="method-start">222898 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">accountCreationTest({Company=Infosys, Email=shubham12@gmail.com, Address=Nashik, FirstName=Shubham, Gender=Mr., City=Nas...)</span>
+                <span class="method-start">241898 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">258425 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(FireFox)</span>
+                <span class="method-start">264955 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">accountCreationTest({Company=Reliance, Email=Akshaypagare12@gmail.com, Address=Pune, FirstName=Akshay, Gender=Mr., City=...)</span>
+                <span class="method-start">286817 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">306006 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(FireFox)</span>
+                <span class="method-start">310567 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">accountCreationTest({Company=TCS, Email=Gauravp@gmail.com, Address=Mumbai, FirstName=Gaurav, Gender=Mr., City=XYZ, Mobil...)</span>
+                <span class="method-start">329721 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">350096 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(FireFox)</span>
+                <span class="method-start">354547 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">accountCreationTest({Company=Wipro, Email=khuship79539@gmail.com, Address=Pune, FirstName=Khushboo, Gender=Mrs., City=SR...)</span>
+                <span class="method-start">373850 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">392592 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(FireFox)</span>
+                <span class="method-start">396785 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">newUserSubscription</span>
+                <span class="method-start">413921 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">434888 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup(FireFox)</span>
+                <span class="method-start">440518 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">deleteUserAccount</span>
+                <span class="method-start">460087 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">479665 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.testcases.IndexPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite after">
+                <span class="method-name">afterSuite</span>
+                <span class="method-start">484302 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

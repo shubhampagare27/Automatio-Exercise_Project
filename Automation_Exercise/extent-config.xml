@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+	<configuration>
+
+		<!-- Theme: standard or dark -->
+		<theme>dark</theme>
+
+		<!-- Document settings -->
+		<encoding>UTF-8</encoding>
+		<protocol>https</protocol>
+		<documentTitle>AutomationExercise</documentTitle>
+		<reportName>AutomationExercise Project Report</reportName>
+
+		<!-- Chart location -->
+		<testViewChartLocation>bottom</testViewChartLocation>
+
+		<!-- Add logo using styles -->
+		<styles>
+            <![CDATA[
+                .nav-wrapper .brand-logo {
+                    background-image: url('D:\eclipse-workspace\Automation_Exercise\Logo\logo.png');
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                    background-position: left center;
+                    padding-left: 60px;
+                    height: 40px;
+                }
+            ]]>
+		</styles>
+
+		<!-- Optional: Additional JavaScript -->
+		<scripts>
+            <![CDATA[
+                $(document).ready(function() {
+                    console.log("Extent Report Loaded Successfully");
+                });
+            ]]>
+		</scripts>
+
+	</configuration>
+</extentreports>
